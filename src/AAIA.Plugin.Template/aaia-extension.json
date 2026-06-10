@@ -1,0 +1,13 @@
+{
+  "id":          "com.example.template-plugin",
+  "displayName": "Template Plugin",
+  "version":     "1.0.0",
+  "host":        "AAIAC",
+  "kind":        "Plugin",
+  "assembly":    "AAIA.Plugin.Template.dll",
+  "description": "A starting point for AAIA client plugins.",
+  "author":      "Your Name",
+  "permissions": [],
+  "supportedPlatforms": ["all"],
+  "minHostVersion": "2.0.0"
+}
